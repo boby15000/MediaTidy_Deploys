@@ -1,0 +1,50 @@
+name: "🐞 Signaler un bug / Report a bug"
+description: "Quelque chose ne fonctionne pas comme prévu / Something does not work as expected"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce problème ! / Thanks for reporting this problem!
+        Vous pouvez écrire en français ou en anglais. / You can write in English or French.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: "Que s'est-il passé ? / What happened?"
+      description: "Décrivez le problème. / Describe the problem."
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: "Comment le reproduire ? / How to reproduce it?"
+      placeholder: |
+        1. J'ai ajouté le dossier… / I added the folder…
+        2. J'ai cliqué sur… / I clicked…
+  - type: textarea
+    id: attendu
+    attributes:
+      label: "Qu'attendiez-vous ? / What did you expect?"
+  - type: textarea
+    id: fichiers
+    attributes:
+      label: "Noms des fichiers concernés / File names involved"
+      description: "Exemple : Les.Experts.S01E01.720p.avi — très utile pour les problèmes de reconnaissance. / Very useful for recognition problems."
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: "Version de MediaTidy / MediaTidy version"
+    validations:
+      required: true
+  - type: input
+    id: systeme
+    attributes:
+      label: "Système / System"
+      placeholder: "Windows 11, macOS 15, Ubuntu 24.04…"
+  - type: textarea
+    id: captures
+    attributes:
+      label: "Captures d'écran / Screenshots"
+      description: "Glissez vos images ici. / Drag your images here."

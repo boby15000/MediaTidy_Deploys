@@ -1,0 +1,30 @@
+name: "💡 Proposer une amélioration / Suggest an improvement"
+description: "Une idée pour rendre MediaTidy meilleur / An idea to make MediaTidy better"
+title: "[Idée / Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci pour votre idée ! / Thanks for your idea!
+        Vous pouvez écrire en français ou en anglais. / You can write in English or French.
+  - type: textarea
+    id: idee
+    attributes:
+      label: "Votre idée / Your idea"
+      description: "Que voudriez-vous que MediaTidy fasse ? / What would you like MediaTidy to do?"
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: "Pourquoi ? / Why?"
+      description: "Dans quelle situation cela vous aiderait-il ? / In which situation would it help you?"
+  - type: input
+    id: version
+    attributes:
+      label: "Version de MediaTidy / MediaTidy version"
+  - type: input
+    id: systeme
+    attributes:
+      label: "Système / System"

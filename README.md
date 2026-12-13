@@ -40,3 +40,10 @@ L'aide complète est intégrée à l'application (bouton **Aide** ou touche **F1
 ---
 
 <sub>Données des séries et des films : The Movie Database (TMDB). *This product uses the TMDB API but is not endorsed or certified by TMDB.*</sub>
+
+## Un bug ? Une idée ?
+
+- 🐞 [Signaler un bug](https://github.com/boby15000/MediaTidy_Deploys/issues/new?template=bug.yml)
+- 💡 [Proposer une amélioration](https://github.com/boby15000/MediaTidy_Deploys/issues/new?template=amelioration.yml)
+
+Ces liens sont aussi dans l'application (panneau de gauche). Un compte GitHub gratuit est nécessaire.
